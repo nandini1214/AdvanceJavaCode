@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+</head>
+<body>
+
+    <h2>Insert Student Details</h2>
+
+    <form action="InsertStudentServlet" method="post">
+
+        Name:
+        <input type="text" name="name" required>
+        <br><br>
+
+        Age:
+        <input type="number" name="age" required>
+        <br><br>
+
+        <input type="submit" value="Insert Student">
+
+    </form>
+
+    <hr>
+
+    <h2>Retrieve Student Details</h2>
+
+    <form action="RetrieveStudentServlet" method="get">
+
+        <input type="submit" value="View All Students">
+
+    </form>
+
+</body>
+</html>
